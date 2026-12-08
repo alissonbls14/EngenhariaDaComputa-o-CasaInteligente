@@ -1,0 +1,94 @@
+=== CASA INTELIGENTE ===
+1. Início:                         0 W
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Comando executado: Ligar Sala
+2. pressionar(0):                  110 W
+Painel: consumo total = 120 W
+Comando executado: Ligar Lâmpada da cozinha
+3. pressionar(1):                  120 W
+Painel: consumo total = 110 W
+Painel: consumo total = 10 W
+Painel: consumo total = 0 W
+Temperatura do ar ajustada para 22 °C.
+Painel: consumo total = 1200 W
+ALERTA: consumo ultrapassou 1000 W! Atual: 1200 W
+Comando executado: Cena Boa noite
+4. pressionar(2):                  1200 W
+Temperatura do ar: 22 °C
+Painel: consumo total = 0 W
+Temperatura do ar restaurada para 24 °C.
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Painel: consumo total = 120 W
+Desfeito: Cena Boa noite
+5. desfazer():                     120 W
+Temperatura do ar: 24 °C
+Painel: consumo total = 110 W
+Painel: consumo total = 10 W
+Painel: consumo total = 0 W
+Temperatura do ar ajustada para 22 °C.
+Painel: consumo total = 1200 W
+ALERTA: consumo ultrapassou 1000 W! Atual: 1200 W
+Refeito: Cena Boa noite
+6. refazer():                      1200 W
+Temperatura do ar ajustada para 18 °C.
+Comando executado: Ajustar ar para 18 °C
+7. pressionar(3):                  1200 W
+Temperatura do ar: 18 °C
+Temperatura do ar restaurada para 22 °C.
+Desfeito: Ajustar ar para 18 °C
+8. desfazer():                     1200 W
+Temperatura do ar: 22 °C
+Painel: consumo total = 0 W
+Temperatura do ar restaurada para 24 °C.
+Painel: consumo total = 10 W
+Painel: consumo total = 110 W
+Painel: consumo total = 120 W
+Desfeito: Cena Boa noite
+9. desfazer():                     120 W
+Temperatura do ar: 24 °C
+Painel: consumo total = 110 W
+Desfeito: Ligar Lâmpada da cozinha
+10a. desfazer():                   110 W
+Painel: consumo total = 100 W
+Painel: consumo total = 0 W
+Desfeito: Ligar Sala
+10b. desfazer():                   0 W
+Aviso: não há nada para desfazer.
+11. desfazer() sem histórico:      0 W
+\n=== ÁRVORE FINAL ===
+Casa (0 W)
+  Térreo (0 W)
+    Sala (0 W)
+      Lâmpada da sala [desligado]
+      TV da sala [desligado]
+    Cozinha (0 W)
+      Lâmpada da cozinha [desligado]
+  Andar superior (0 W)
+    Quarto (0 W)
+      Lâmpada do quarto [desligado]
+      Ar do quarto [desligado]
+\n=== LOG DE EVENTOS ===
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da sala: desligado
+TV da sala: desligado
+Lâmpada da cozinha: desligado
+Ar do quarto: ligado
+Ar do quarto: desligado
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da sala: desligado
+TV da sala: desligado
+Lâmpada da cozinha: desligado
+Ar do quarto: ligado
+Ar do quarto: desligado
+Lâmpada da sala: ligado
+TV da sala: ligado
+Lâmpada da cozinha: ligado
+Lâmpada da cozinha: desligado
+Lâmpada da sala: desligado
+TV da sala: desligado
