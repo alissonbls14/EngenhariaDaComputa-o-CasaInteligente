@@ -1,4 +1,4 @@
-# Casa Inteligente — Composite, Observer e Command
+# Casa Inteligente - Composite, Observer e Command
 
 Projeto em Java 8 ou superior, sem bibliotecas externas.
 
